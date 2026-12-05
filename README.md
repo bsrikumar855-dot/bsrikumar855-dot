@@ -62,7 +62,7 @@ Four, on purpose — not a repo index. Each one exists to prove something differ
 | **[PRYSM](https://github.com/bsrikumar855-dot/PRYSM)** | A continuous AI compliance operating system. Most compliance is a one-time audit that goes stale the day after it passes; PRYSM treats it as a running process — monitoring AI behaviour continuously and enforcing policy while the system is live, not after. TypeScript. Flagship, in active development. |
 | **GradeMIND** | AI answer sheet validation for educators. Handwriting to structured evaluation, with a rubric-grounded validator between the model and the mark. |
 | **UNBLUFF** | Placement-preparation tool, built as a Prompt Wars hackathon entry in a 4-hour build. |
-| **[DriftCheck](https://www.npmjs.com/package/@shreekumar007/driftcheck)** | A TypeScript CLI that checks a live deployment actually works, beyond the build succeeding. Published to npm. |
+| **[DriftCheck](https://www.npmjs.com/package/@shreekumar007/driftcheck)** | A TypeScript CLI that checks a live deployment actually works, beyond the build succeeding. Published to npm. [Source and demo](https://github.com/bsrikumar855-dot/DriftCheck). |
 
 The rest — experiments, tools and one-offs — are on
 [GitHub](https://github.com/bsrikumar855-dot?tab=repositories) and the
