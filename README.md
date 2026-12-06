@@ -68,6 +68,9 @@ The rest — experiments, tools and one-offs — are on
 [GitHub](https://github.com/bsrikumar855-dot?tab=repositories) and the
 [portfolio](https://shreekumarb.vercel.app/) if you want the full list.
 
+I also contribute upstream. In [ilastik #3267](https://github.com/ilastik/ilastik/pull/3267),
+I fixed how export dimensions appear in the settings dialog and how region coordinates appear in filenames.
+
 ---
 
 ### What building these actually taught me
