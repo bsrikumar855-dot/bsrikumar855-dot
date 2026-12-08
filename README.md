@@ -37,6 +37,8 @@ whether any of it works.
 
 **Backends & full stack** — FastAPI and Node services, REST APIs, PostgreSQL and MySQL, React
 and TypeScript on the front. Most of what I build ships behind an endpoint someone can call.
+For [Minchal](https://github.com/santheesh73/Minchal-deploy/commit/25d5dd44231edb2a45c9d7cbf27a8453861d2f15),
+I built a manual-entry fallback for electricity bills that reuses the same validation as photo uploads.
 
 **Automation** — GitHub Actions, scheduled jobs and Python scripts doing the work I'd otherwise
 do by hand twice a week.
