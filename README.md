@@ -83,6 +83,8 @@ confidently and wrongly, and confidently-wrong is the one failure mode a teacher
 forgive. The fix wasn't a better prompt — it was making every mark traceable to a line in the
 rubric, and refusing to emit one that isn't.
 
+**A forecast is only as good as its timeline.** In my [September Orchestrate audit](https://github.com/bsrikumar855-dot/Hackerrank-Orchestrate-September/blob/main/evaluation/FINAL_AUDIT.md), I caught a forecast counting salary before it was available. The fix uses the settlement date, with a regression test for the early-credit case.
+
 **Compliance decays quietly.** A system that passed an audit in January can drift by March and
 nothing announces it. That's the whole reason PRYSM is continuous — the failures worth catching
 are the ones nobody is watching for.
