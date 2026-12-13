@@ -43,6 +43,7 @@ I built a manual-entry fallback for electricity bills that reuses the same valid
 
 **Automation** — GitHub Actions, scheduled jobs and Python scripts doing the work I'd otherwise
 do by hand twice a week.
+After auditing two Python hackathon builds with [NO-SHORTCUTS](https://github.com/bsrikumar855-dot/NO-SHORTCUTS#real-world-results), I added regression tests so legitimate status mappings and exit codes wouldn't be flagged as shortcuts.
 
 ### Running right now
 
