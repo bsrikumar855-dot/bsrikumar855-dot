@@ -30,6 +30,7 @@ auditing it once, and a grading engine that has to defend every mark it gives.
 **EdTech** — **GradeMIND** is the main one. Handwritten answer sheets in, structured evaluation
 out, built for real classrooms rather than a demo dataset. The hard part was never the OCR; it
 was making the score explainable enough that a teacher would trust it.
+[GradeMIND v2](https://github.com/bsrikumar855-dot/GradeMIND-Reloded/commit/3207d0dab27086c84d48c558e5a42b185252af64) uses one PostgreSQL snapshot for both the backup and its row counts, so ongoing OCR writes don’t skew restore checks.
 
 **Computer vision** — OpenCV pipelines for live video and document images: handwriting
 extraction, real-time detection on CCTV feeds, and the unglamorous preprocessing that decides
