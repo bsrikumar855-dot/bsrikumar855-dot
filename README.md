@@ -76,6 +76,8 @@ The rest — experiments, tools and one-offs — are on
 I also contribute upstream. In [ilastik #3267](https://github.com/ilastik/ilastik/pull/3267),
 I fixed how export dimensions appear in the settings dialog and how region coordinates appear in filenames.
 
+For [PlinthUI’s Flow Background](https://github.com/PlinthUI/PlinthUI/commit/c70b354f8e2b42045f37ddce94c63c7c7ac35270), I made the animation draw a single still frame when reduced motion is enabled and skip drawing when it’s offscreen.
+
 ---
 
 ### What building these actually taught me
