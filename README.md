@@ -31,6 +31,7 @@ auditing it once, and a grading engine that has to defend every mark it gives.
 out, built for real classrooms rather than a demo dataset. The hard part was never the OCR; it
 was making the score explainable enough that a teacher would trust it.
 [GradeMIND v2](https://github.com/bsrikumar855-dot/GradeMIND-Reloded/commit/3207d0dab27086c84d48c558e5a42b185252af64) uses one PostgreSQL snapshot for both the backup and its row counts, so ongoing OCR writes don’t skew restore checks.
+A [readiness regression test](https://github.com/bsrikumar855-dot/GradeMIND-Reloded/commit/91f003efcc3f8da0d5b039d33a78422ffa02a962) runs the script’s SQL against the migrated PostgreSQL schema, after CI caught an invalid query that the Docker stand-in missed.
 
 **Computer vision** — OpenCV pipelines for live video and document images: handwriting
 extraction, real-time detection on CCTV feeds, and the unglamorous preprocessing that decides
