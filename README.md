@@ -84,9 +84,8 @@ For [PlinthUI’s Flow Background](https://github.com/PlinthUI/PlinthUI/commit/c
 
 ### What building these actually taught me
 
-**A model that can't be checked can't be trusted with a grade.** Early GradeMIND scored
-confidently and wrongly, and confidently-wrong is the one failure mode a teacher will never
-forgive. The fix wasn't a better prompt — it was making every mark traceable to a line in the
+**A model that can't be checked can't be trusted with a grade.** Early GradeMIND gave
+wrong grades with confidence, and that’s the one failure mode a teacher will never forgive. The fix wasn't a better prompt — it was making every mark traceable to a line in the
 rubric, and refusing to emit one that isn't.
 
 **A forecast is only as good as its timeline.** In my [September Orchestrate audit](https://github.com/bsrikumar855-dot/Hackerrank-Orchestrate-September/blob/main/evaluation/FINAL_AUDIT.md), I caught a forecast counting salary before it was available. The fix uses the settlement date, with a regression test for the early-credit case.
