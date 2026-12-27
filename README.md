@@ -26,6 +26,7 @@ classify what's being asked, pick the right tool, call it, and reason over what 
 before answering. A developer-intelligence agent that reads a codebase and automates the boring
 parts of a dev workflow, a compliance system that watches AI behaviour continuously instead of
 auditing it once, and a grading engine that has to defend every mark it gives.
+For [Bareeki’s practice-call integration](https://github.com/padmanabhansb08/pakka/pull/17), I fixed a startup deadlock by sending audio after the socket opens instead of waiting for the provider’s connection event. A regression test checks that ordering, and the PR documents a real Sarvam call with synthetic caller audio.
 
 **EdTech** — **GradeMIND** is the main one. Handwritten answer sheets in, structured evaluation
 out, built for real classrooms rather than a demo dataset. The hard part was never the OCR; it
