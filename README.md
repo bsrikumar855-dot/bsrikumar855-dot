@@ -60,6 +60,8 @@ watching.
 
 In active development · `TypeScript` · continuous monitoring + policy enforcement
 
+I co-authored a paper on PRYSM’s inline policy enforcement and tamper-evident evidence, listed in the [IJRPR November 2026 issue archive](https://ijrpr.com/archive.php?issue=11&volume=7) (vol. 7, issue 11, entry 1134).
+
 ---
 
 ### Selected work
