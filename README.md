@@ -42,6 +42,7 @@ whether any of it works.
 and TypeScript on the front. Most of what I build ships behind an endpoint someone can call.
 For [Minchal](https://github.com/santheesh73/Minchal-deploy/commit/25d5dd44231edb2a45c9d7cbf27a8453861d2f15),
 I built a manual-entry fallback for electricity bills that reuses the same validation as photo uploads.
+I also added a [preflight regression](https://github.com/santheesh73/Minchal-deploy/commit/f5adcc00c5ed13f4191c81175d4d49eda6aac645) for the empty symptom list the real UI sends, after existing fixtures missed a backend crash.
 For [Secure RAG Chatbot’s test fixture](https://github.com/bsrikumar855-dot/Rag-Chatbot/commit/29da06f27e7e8919b48350fb9e05bfebbcac41db), I reset retrieval depth and similarity thresholds before each test, alongside the database and vector store, to keep test settings isolated.
 [Ahal API Reliability Workbench](https://github.com/bsrikumar855-dot/coderepo-react-node-ahal) chains API calls, passes values between steps, and records where a run failed.
 The [local demo workflow](https://github.com/bsrikumar855-dot/coderepo-react-node-ahal/blob/main/backend/src/scripts/seed.js) creates a user, places an order for that user, then confirms the order using the ID returned by the previous step.
